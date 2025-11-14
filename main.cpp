@@ -1,3 +1,10 @@
+/*
+WEL24MX1S4
+Aleksandra Bereda
+14.11.2025
+Linux
+10.202.131.87
+*/
 #include <iostream>
 using namespace std;
  
